@@ -1,0 +1,6 @@
+LEGIP 215 135.119.79.39
+LEG 215 ATT 0 DEN rc=255 dt=4.2 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 215 ATT 1 DEN rc=255 dt=4.1 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 215 ATT 2 DEN rc=255 dt=4.1 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 215 ATT 3 DEN rc=255 dt=4.1 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 215 ATT 4 DEN rc=255 dt=4.2 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
