@@ -1,0 +1,5 @@
+LEGIP 133 52.149.13.18
+LEG 133 ATT 0 DEN rc=255 dt=4.3 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 133 ATT 1 DEN rc=255 dt=4.3 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 133 ATT 2 DEN rc=255 dt=4.3 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 133 ATT 3 DEN rc=255 dt=4.3 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
