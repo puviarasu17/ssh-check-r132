@@ -1,0 +1,9 @@
+LEGIP 253 52.240.183.54
+LEG 253 ATT 0 DEN rc=255 dt=4.0 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 253 ATT 1 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 253 ATT 2 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 253 ATT 3 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 253 ATT 4 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 253 ATT 5 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 253 ATT 6 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 253 ATT 7 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
