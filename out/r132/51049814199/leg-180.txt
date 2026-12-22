@@ -1,0 +1,4 @@
+LEGIP 180 3.42.157.135
+LEG 180 ATT 0 INC rc=255 dt=8.0 user=root OUT ssh: connect to host 92.113.34.9 port 22: Connection timed out
+LEG 180 ATT 1 INC rc=255 dt=8.0 user=root OUT ssh: connect to host 92.113.34.9 port 22: Connection timed out
+LEG 180 ATT 2 INC rc=255 dt=8.0 user=root OUT ssh: connect to host 92.113.34.9 port 22: Connection timed out
