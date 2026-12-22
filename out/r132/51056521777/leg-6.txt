@@ -1,0 +1,9 @@
+LEGIP 6 172.206.23.223
+LEG 6 ATT 0 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 6 ATT 1 DEN rc=255 dt=4.0 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 6 ATT 2 DEN rc=255 dt=2.4 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 6 ATT 3 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 6 ATT 4 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 6 ATT 5 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 6 ATT 6 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 6 ATT 7 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
