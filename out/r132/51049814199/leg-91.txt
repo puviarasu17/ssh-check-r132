@@ -1,0 +1,4 @@
+LEGIP 91 172.174.199.48
+LEG 91 ATT 0 DEN rc=255 dt=3.9 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 91 ATT 1 DEN rc=255 dt=3.9 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 91 ATT 2 DEN rc=255 dt=2.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
