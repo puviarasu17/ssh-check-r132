@@ -1,0 +1,6 @@
+LEGIP 234 20.9.244.104
+LEG 234 ATT 0 DEN rc=255 dt=4.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 234 ATT 1 INC rc=255 dt=0.4 user=root OUT 
+LEG 234 ATT 2 DEN rc=255 dt=4.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 234 ATT 3 DEN rc=255 dt=4.5 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 234 ATT 4 INC rc=255 dt=0.4 user=root OUT kex_exchange_identification: read: Connection reset by peer
