@@ -1,0 +1,9 @@
+LEGIP 32 134.138.54.58
+LEG 32 ATT 0 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 32 ATT 1 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 32 ATT 2 INC rc=255 dt=0.3 user=ubuntu OUT kex_exchange_identification: read: Connection reset by peer
+LEG 32 ATT 3 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 32 ATT 4 DEN rc=255 dt=4.0 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 32 ATT 5 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 32 ATT 6 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 32 ATT 7 DEN rc=255 dt=3.9 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
