@@ -1,0 +1,5 @@
+LEGIP 175 172.210.135.192
+LEG 175 ATT 0 INC rc=255 dt=0.2 user=ubuntu OUT kex_exchange_identification: read: Connection reset by peer
+LEG 175 ATT 1 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 175 ATT 2 INC rc=255 dt=0.2 user=ubuntu OUT 
+LEG 175 ATT 3 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
