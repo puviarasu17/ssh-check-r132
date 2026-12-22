@@ -1,0 +1,4 @@
+LEGIP 192 48.216.250.162
+LEG 192 ATT 0 DEN rc=255 dt=4.1 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 192 ATT 1 DEN rc=255 dt=4.0 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
+LEG 192 ATT 2 DEN rc=255 dt=4.1 user=root OUT root@92.113.34.9: Permission denied (publickey,password).
