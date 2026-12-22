@@ -1,0 +1,5 @@
+LEGIP 215 20.120.182.198
+LEG 215 ATT 0 DEN rc=255 dt=4.3 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 215 ATT 1 DEN rc=255 dt=4.3 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 215 ATT 2 DEN rc=255 dt=4.3 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 215 ATT 3 DEN rc=255 dt=4.3 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
