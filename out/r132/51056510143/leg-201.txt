@@ -1,0 +1,9 @@
+LEGIP 201 48.217.149.218
+LEG 201 ATT 0 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 201 ATT 1 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 201 ATT 2 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 201 ATT 3 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 201 ATT 4 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 201 ATT 5 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 201 ATT 6 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 201 ATT 7 DEN rc=255 dt=3.8 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
