@@ -1,0 +1,5 @@
+LEGIP 209 74.159.124.242
+LEG 209 ATT 0 DEN rc=255 dt=4.1 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 209 ATT 1 DEN rc=255 dt=4.1 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 209 ATT 2 DEN rc=255 dt=4.1 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
+LEG 209 ATT 3 DEN rc=255 dt=4.1 user=ubuntu OUT ubuntu@92.113.34.9: Permission denied (publickey,password).
